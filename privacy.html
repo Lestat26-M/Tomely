@@ -47,6 +47,7 @@
 <table>
 <tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
 <tr><td>Google Books API (Google)</td><td>Your search text or scanned ISBN; standard request data such as IP address</td><td>Finding book details and covers</td></tr>
+<tr><td>Tomely API (our server, zgy.com.tr)</td><td>Turkish search text; on devices without Apple Intelligence, the text you type in "What do you feel like reading?" and the app language; IP address. The wish is passed to an AI model provider (DeepSeek or a model via OpenRouter) to suggest books. Wish texts and model answers are not stored in our logs.</td><td>Turkish book search, mood-based recommendations</td></tr>
 <tr><td>Open Library (Internet Archive)</td><td>Search text; for recommendations: topics, author names and titles of books in your library, sent as search queries; IP address</td><td>Search fallback, recommendations, New Releases, book covers</td></tr>
 <tr><td>Google AdMob &amp; User Messaging Platform (Google)</td><td>See section 3</td><td>Showing ads in the free version and collecting consent</td></tr>
 <tr><td>Apple App Store</td><td>Purchase handled by Apple; the app only learns whether Tomely Pro is active</td><td>In-app purchase</td></tr>
@@ -120,6 +121,7 @@
 <table>
 <tr><th>Servis</th><th>Gönderilen</th><th>Amaç</th></tr>
 <tr><td>Google Books API (Google)</td><td>Arama metnin veya taranan ISBN; IP adresi gibi standart istek bilgileri</td><td>Kitap bilgisi ve kapak bulma</td></tr>
+<tr><td>Tomely API (sunucumuz, zgy.com.tr)</td><td>Türkçe arama metni; Apple Intelligence olmayan cihazlarda "Canın ne okumak istiyor?" alanına yazdığın metin ve uygulama dili; IP adresi. İstek, kitap önermesi için bir yapay zekâ model sağlayıcısına (DeepSeek veya OpenRouter üzerinden bir model) iletilir. İstek metni ve model yanıtı kayıtlarımızda saklanmaz.</td><td>Türkçe kitap arama, hislere göre öneri</td></tr>
 <tr><td>Open Library (Internet Archive)</td><td>Arama metni; öneriler için kitaplığındaki kitapların konuları, yazar adları ve başlıkları (arama sorgusu olarak); IP adresi</td><td>Yedek arama, öneriler, Yeni Çıkanlar, kitap kapakları</td></tr>
 <tr><td>Google AdMob ve User Messaging Platform (Google)</td><td>Bkz. 3. bölüm</td><td>Ücretsiz sürümde reklam gösterme ve izin alma</td></tr>
 <tr><td>Apple App Store</td><td>Satın alma Apple tarafından yapılır; uygulama yalnızca Tomely Pro'nun etkin olup olmadığını öğrenir</td><td>Uygulama içi satın alma</td></tr>
